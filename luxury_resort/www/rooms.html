@@ -1,0 +1,78 @@
+{% include "luxury_resort/templates/includes/navbar.html" %}
+<main class="resort-main">
+	<section class="resort-page-hero" style="background-image: url('https://images.pexels.com/photos/1838554/pexels-photo-1838554.jpeg?w=1920&auto=compress');">
+		<div class="resort-page-hero-overlay"></div>
+		<h1 class="resort-page-hero-title">Our Accommodations</h1>
+	</section>
+	<section class="resort-section resort-rooms-page">
+		<div class="resort-filter-tabs" id="resort-room-tabs">
+			<button type="button" class="resort-tab active" data-category="all">All</button>
+			<button type="button" class="resort-tab" data-category="villa">Villas</button>
+			<button type="button" class="resort-tab" data-category="suite">Suites</button>
+			<button type="button" class="resort-tab" data-category="residence">Residences</button>
+		</div>
+		<div class="resort-rooms-grid resort-rooms-grid-page" id="resort-rooms-grid">
+			<article class="resort-room-card-detail" data-category="villa" id="garden-pool-villa">
+				<div class="resort-room-card-img"><img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?w=800&auto=compress" alt="Garden Pool Villa" loading="lazy" /></div>
+				<div class="resort-room-card-body">
+					<h3>Garden Pool Villa</h3>
+					<p class="resort-room-meta">1,200 sq ft · Up to 3 guests</p>
+					<div class="resort-room-amenities"><span>Wi‑Fi</span><span>Pool</span><span>AC</span><span>Butler</span></div>
+					<p class="resort-room-price">From ₹ 28,000 / night</p>
+					<button type="button" class="resort-btn resort-btn-gold resort-room-expand-btn">Book Now</button>
+				</div>
+			</article>
+			<article class="resort-room-card-detail" data-category="suite" id="clifftop-suite">
+				<div class="resort-room-card-img"><img src="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?w=800&auto=compress" alt="Clifftop Suite" loading="lazy" /></div>
+				<div class="resort-room-card-body">
+					<h3>Clifftop Suite</h3>
+					<p class="resort-room-meta">1,800 sq ft · Up to 4 guests</p>
+					<div class="resort-room-amenities"><span>Wi‑Fi</span><span>Pool</span><span>AC</span><span>Butler</span></div>
+					<p class="resort-room-price">From ₹ 38,000 / night</p>
+					<button type="button" class="resort-btn resort-btn-gold resort-room-expand-btn">Book Now</button>
+				</div>
+			</article>
+			<article class="resort-room-card-detail" data-category="residence" id="presidential">
+				<div class="resort-room-card-img"><img src="https://images.pexels.com/photos/1579253/pexels-photo-1579253.jpeg?w=800&auto=compress" alt="Presidential Residence" loading="lazy" /></div>
+				<div class="resort-room-card-body">
+					<h3>Presidential Residence</h3>
+					<p class="resort-room-meta">4,500 sq ft · Up to 6 guests</p>
+					<div class="resort-room-amenities"><span>Wi‑Fi</span><span>Pool</span><span>AC</span><span>Butler</span></div>
+					<p class="resort-room-price">From ₹ 1,25,000 / night</p>
+					<button type="button" class="resort-btn resort-btn-gold resort-room-expand-btn">Book Now</button>
+				</div>
+			</article>
+			<article class="resort-room-card-detail" data-category="villa">
+				<div class="resort-room-card-img"><img src="https://images.pexels.com/photos/2291624/pexels-photo-2291624.jpeg?w=800&auto=compress" alt="Estate Villa" loading="lazy" /></div>
+				<div class="resort-room-card-body">
+					<h3>Estate Villa</h3>
+					<p class="resort-room-meta">2,100 sq ft · Up to 4 guests</p>
+					<div class="resort-room-amenities"><span>Wi‑Fi</span><span>Pool</span><span>AC</span></div>
+					<p class="resort-room-price">From ₹ 45,000 / night</p>
+					<button type="button" class="resort-btn resort-btn-gold resort-room-expand-btn">Book Now</button>
+				</div>
+			</article>
+			<article class="resort-room-card-detail" data-category="suite">
+				<div class="resort-room-card-img"><img src="https://images.pexels.com/photos/3659683/pexels-photo-3659683.jpeg?w=800&auto=compress" alt="Valley View Suite" loading="lazy" /></div>
+				<div class="resort-room-card-body">
+					<h3>Valley View Suite</h3>
+					<p class="resort-room-meta">1,500 sq ft · Up to 3 guests</p>
+					<div class="resort-room-amenities"><span>Wi‑Fi</span><span>AC</span><span>Butler</span></div>
+					<p class="resort-room-price">From ₹ 32,000 / night</p>
+					<button type="button" class="resort-btn resort-btn-gold resort-room-expand-btn">Book Now</button>
+				</div>
+			</article>
+			<article class="resort-room-card-detail" data-category="residence">
+				<div class="resort-room-card-img"><img src="https://images.pexels.com/photos/4946515/pexels-photo-4946515.jpeg?w=800&auto=compress" alt="Coffee Plantation Residence" loading="lazy" /></div>
+				<div class="resort-room-card-body">
+					<h3>Coffee Plantation Residence</h3>
+					<p class="resort-room-meta">3,200 sq ft · Up to 5 guests</p>
+					<div class="resort-room-amenities"><span>Wi‑Fi</span><span>Pool</span><span>AC</span><span>Butler</span></div>
+					<p class="resort-room-price">From ₹ 85,000 / night</p>
+					<button type="button" class="resort-btn resort-btn-gold resort-room-expand-btn">Book Now</button>
+				</div>
+			</article>
+		</div>
+	</section>
+</main>
+{% include "luxury_resort/templates/includes/footer.html" %}

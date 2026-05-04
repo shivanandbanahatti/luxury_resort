@@ -1,0 +1,69 @@
+{% include "luxury_resort/templates/includes/navbar.html" %}
+<main class="resort-main">
+	<section class="resort-page-hero" style="background-image: url('https://images.pexels.com/photos/3997989/pexels-photo-3997989.jpeg?w=1920&auto=compress');">
+		<div class="resort-page-hero-overlay"></div>
+		<h1 class="resort-page-hero-title">Spa & Wellness</h1>
+	</section>
+	<section class="resort-section resort-spa-intro">
+		<p class="resort-intro-quote">Forest bathing, Ayurvedic traditions and herbal treatments using local spices and coffee scrubs. Where the Western Ghats meet timeless wellness.</p>
+	</section>
+	<section class="resort-section resort-accordion-section">
+		<div class="resort-accordion">
+			<div class="resort-accordion-item open">
+				<button type="button" class="resort-accordion-head" aria-expanded="true">Massages</button>
+				<div class="resort-accordion-body open">
+					<div class="resort-treatment"><strong>Vanadhara Signature</strong> — 90 min — ₹ 12,000 — Our signature blend of Coorg coffee and native oils.</div>
+					<div class="resort-treatment"><strong>Deep Tissue</strong> — 60 min — ₹ 8,500 — Targeted relief for muscle tension.</div>
+					<div class="resort-treatment"><strong>Hot Stone</strong> — 75 min — ₹ 10,000 — Basalt stones and aromatic oils.</div>
+					<div class="resort-treatment"><strong>Four Hands</strong> — 60 min — ₹ 15,000 — Synchronised massage by two therapists.</div>
+				</div>
+			</div>
+			<div class="resort-accordion-item">
+				<button type="button" class="resort-accordion-head" aria-expanded="false">Facials</button>
+				<div class="resort-accordion-body">
+					<div class="resort-treatment"><strong>Coorg Glow</strong> — 60 min — ₹ 9,000 — Coffee and honey renewal.</div>
+					<div class="resort-treatment"><strong>Gold Radiance</strong> — 75 min — ₹ 14,000 — 24K gold and pearl extract.</div>
+					<div class="resort-treatment"><strong>Men's Revival</strong> — 45 min — ₹ 6,500 — Deep cleanse and hydration.</div>
+				</div>
+			</div>
+			<div class="resort-accordion-item">
+				<button type="button" class="resort-accordion-head" aria-expanded="false">Body Treatments</button>
+				<div class="resort-accordion-body">
+					<div class="resort-treatment"><strong>Body Wrap — Forest Green</strong> — 90 min — ₹ 11,000 — Native herbs and clay.</div>
+					<div class="resort-treatment"><strong>Scrub — Coffee & Cardamom</strong> — 60 min — ₹ 7,500 — Exfoliation and moisture.</div>
+				</div>
+			</div>
+			<div class="resort-accordion-item">
+				<button type="button" class="resort-accordion-head" aria-expanded="false">Wellness Journeys</button>
+				<div class="resort-accordion-body">
+					<div class="resort-treatment"><strong>Half Day Retreat</strong> — 4 hours — ₹ 28,000 — Massage, facial, and refreshments.</div>
+					<div class="resort-treatment"><strong>Full Day Sanctuary</strong> — 7 hours — ₹ 48,000 — Multiple treatments and lunch.</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="resort-section resort-section-dark">
+		<h2 class="resort-section-title resort-section-title-light">Spa Facilities</h2>
+		<div class="resort-facilities-grid">
+			<div class="resort-facility-card"><span class="resort-facility-icon">♨</span><h3>Infinity Pool</h3><p>Heated pool with valley views</p></div>
+			<div class="resort-facility-card"><span class="resort-facility-icon">☁</span><h3>Steam & Sauna</h3><p>Traditional steam and Finnish sauna</p></div>
+			<div class="resort-facility-card"><span class="resort-facility-icon">☯</span><h3>Meditation Pavilion</h3><p>Guided sessions at dawn</p></div>
+		</div>
+	</section>
+	<section class="resort-section">
+		<h2 class="resort-section-title">Book a Treatment</h2>
+		<form class="resort-spa-form" action="#" method="post">
+			<div class="resort-form-row">
+				<div class="resort-form-group"><label for="spa-name">Name</label><input type="text" id="spa-name" name="name" required /></div>
+				<div class="resort-form-group"><label for="spa-email">Email</label><input type="email" id="spa-email" name="email" required /></div>
+			</div>
+			<div class="resort-form-row">
+				<div class="resort-form-group"><label for="spa-date">Preferred Date</label><input type="date" id="spa-date" name="date" /></div>
+				<div class="resort-form-group"><label for="spa-treatment">Treatment</label><select id="spa-treatment" name="treatment"><option>Vanadhara Signature Massage</option><option>Coorg Glow Facial</option><option>Half Day Retreat</option></select></div>
+			</div>
+			<div class="resort-form-group"><label for="spa-notes">Notes</label><textarea id="spa-notes" name="notes" rows="3"></textarea></div>
+			<button type="submit" class="resort-btn resort-btn-gold">Request Booking</button>
+		</form>
+	</section>
+</main>
+{% include "luxury_resort/templates/includes/footer.html" %}

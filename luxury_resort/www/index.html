@@ -1,0 +1,252 @@
+<!--
+  Hero video sources: Pexels.com (CC0 License)
+  Free for personal and commercial use. No attribution required.
+  Video IDs: 2565896, 15346324, 12493599
+  Poster image ID: 975771
+  License: https://www.pexels.com/license/
+  Replace with actual resort drone footage before go-live.
+-->
+{% include "luxury_resort/templates/includes/navbar.html" %}
+<main class="resort-main">
+{% raw %}
+	<section class="hero-section" id="hero">
+		<div class="hero-video-wrapper">
+			<video
+				id="heroVideo"
+				class="hero-video"
+				autoplay
+				muted
+				loop
+				playsinline
+				preload="metadata"
+				poster="https://images.pexels.com/photos/975771/pexels-photo-975771.jpeg?w=1920&auto=compress"
+			>
+				<source
+					src="/assets/luxury_resort/videos/hero.mp4"
+					type="video/mp4"
+				/>
+				<source
+					src="https://videos.pexels.com/video-files/2565896/2565896-hd_1920_1080_30fps.mp4"
+					type="video/mp4"
+				/>
+			</video>
+			<div class="hero-video-overlay"></div>
+		</div>
+		<div class="hero-content">
+			<p class="hero-label">WELCOME TO</p>
+			<h1 class="hero-title">Vanadhara Resort</h1>
+			<p class="hero-subtitle">Nestled in the hills of Kodagu, Karnataka</p>
+			<div class="hero-scroll-indicator">
+				<span class="scroll-line"></span>
+				<span class="scroll-text">Scroll</span>
+			</div>
+		</div>
+		<div class="hero-booking-widget">
+			<div class="widget-fields">
+				<div class="widget-field">
+					<label class="widget-label">CHECK-IN</label>
+					<input type="date" id="checkin" class="widget-input" />
+				</div>
+				<div class="widget-field">
+					<label class="widget-label">CHECK-OUT</label>
+					<input type="date" id="checkout" class="widget-input" />
+				</div>
+				<div class="widget-field">
+					<label class="widget-label">GUESTS</label>
+					<select id="guests" class="widget-input">
+						<option value="1">1 Guest</option>
+						<option value="2" selected>2 Guests</option>
+						<option value="3">3 Guests</option>
+						<option value="4">4+ Guests</option>
+					</select>
+				</div>
+				<div class="widget-field">
+					<a href="/resort/booking" class="widget-btn">
+						CHECK AVAILABILITY
+					</a>
+				</div>
+			</div>
+		</div>
+	</section>
+{% endraw %}
+	<!-- ══ INTRO + STATS SECTION ══ -->
+	<section class="intro-section">
+		<div class="intro-quote-wrap">
+			<p class="intro-quote">
+				Where the Coorg mist meets timeless luxury.
+			</p>
+			<span class="gold-divider"></span>
+		</div>
+		<div class="intro-columns">
+			<div class="intro-left">
+				<p class="intro-description">
+					Set in the Western Ghats of Kodagu, Vanadhara Resort sits
+					amid UNESCO-listed biodiversity, coffee estates, and the
+					legacy of Kodava heritage. Our 142 suites and villas overlook
+					misty hills and spice plantations, with the origins of the
+					Kaveri river within reach. Every detail honours Coorg — from
+					estate honey and coffee in the corridors to treatments rooted
+					in local herbs and forest bathing.
+				</p>
+			</div>
+			<div class="intro-right">
+				<div class="counters-grid">
+					<div class="counter-item">
+						<span class="counter-number" data-target="142" data-suffix="">0</span>
+						<span class="counter-label">Luxury Suites</span>
+					</div>
+					<div class="counter-item">
+						<span class="counter-number" data-target="6" data-suffix="">0</span>
+						<span class="counter-label">Dining Venues</span>
+					</div>
+					<div class="counter-item">
+						<span class="counter-number" data-target="4" data-suffix=".9★">0</span>
+						<span class="counter-label">Guest Rating</span>
+					</div>
+					<div class="counter-item">
+						<span class="counter-number" data-target="23" data-suffix="">0</span>
+						<span class="counter-label">Years of Excellence</span>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- ══ END INTRO + STATS ══ -->
+	<!-- ══ ROOMS SECTION ══ -->
+	<section class="rooms-section">
+		<div class="section-header">
+			<span class="section-label">Accommodations</span>
+			<h2 class="section-heading">Curated Sanctuaries</h2>
+		</div>
+		<div class="rooms-grid">
+			<div class="room-card">
+				<div class="room-card-image-wrap">
+					<img
+						src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?w=800&auto=compress"
+						alt="Garden Pool Villa"
+						class="room-card-image"
+						loading="lazy"
+					/>
+				</div>
+				<div class="room-card-body">
+					<h3 class="room-card-name">Garden Pool Villa</h3>
+					<p class="room-card-desc">
+						Your private villa with a plunge pool amid lush coffee and pepper.
+					</p>
+					<span class="room-card-price">From ₹ 28,000 / night</span>
+					<a href="/resort/rooms#garden-pool-villa" class="room-card-link">
+						Explore &nbsp;→
+					</a>
+				</div>
+			</div>
+			<div class="room-card">
+				<div class="room-card-image-wrap">
+					<img
+						src="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?w=800&auto=compress"
+						alt="Clifftop Suite"
+						class="room-card-image"
+						loading="lazy"
+					/>
+				</div>
+				<div class="room-card-body">
+					<h3 class="room-card-name">Clifftop Suite</h3>
+					<p class="room-card-desc">
+						Uninterrupted valley views from your suite on the edge of the world.
+					</p>
+					<span class="room-card-price">From ₹ 38,000 / night</span>
+					<a href="/resort/rooms#clifftop-suite" class="room-card-link">
+						Explore &nbsp;→
+					</a>
+				</div>
+			</div>
+			<div class="room-card">
+				<div class="room-card-image-wrap">
+					<img
+						src="https://images.pexels.com/photos/1579253/pexels-photo-1579253.jpeg?w=800&auto=compress"
+						alt="Presidential Residence"
+						class="room-card-image"
+						loading="lazy"
+					/>
+				</div>
+				<div class="room-card-body">
+					<h3 class="room-card-name">Presidential Residence</h3>
+					<p class="room-card-desc">
+						Three bedrooms, private pool, and dedicated butler service.
+					</p>
+					<span class="room-card-price">From ₹ 1,25,000 / night</span>
+					<a href="/resort/rooms#presidential" class="room-card-link">
+						Explore &nbsp;→
+					</a>
+				</div>
+			</div>
+		</div>
+		<div class="rooms-cta-wrap">
+			<a href="/resort/rooms" class="btn-gold">View All Accommodations</a>
+		</div>
+	</section>
+	<!-- ══ END ROOMS SECTION ══ -->
+	<section class="resort-experiences resort-section experiences-section">
+		<div class="resort-experience-block experience-block resort-experience-left">
+			<div class="resort-experience-img experience-image"><img src="https://images.pexels.com/photos/3997993/pexels-photo-3997993.jpeg?w=800&auto=compress" alt="The Spa Collective" loading="lazy" /></div>
+			<div class="resort-experience-content experience-text">
+				<span class="resort-label experience-category">Wellness</span>
+				<h2 class="experience-heading">The Spa Collective</h2>
+				<p class="experience-desc">Ancient Coorg traditions meet contemporary therapies. Our spa draws on local ingredients—wild honey, coffee, and native herbs—for treatments that restore body and mind.</p>
+				<a href="/resort/spa" class="resort-link resort-link-arrow experience-link">Discover More</a>
+			</div>
+		</div>
+		<div class="resort-experience-block experience-block reverse resort-experience-right">
+			<div class="resort-experience-img experience-image"><img src="https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg?w=800&auto=compress" alt="Culinary Journeys" loading="lazy" /></div>
+			<div class="resort-experience-content experience-text">
+				<span class="resort-label experience-category">Dining</span>
+				<h2 class="experience-heading">Culinary Journeys</h2>
+				<p class="experience-desc">Six distinct venues, from all-day terrace dining to Japanese omakase and a cellar for wine and cheese. Farm-to-table and forest-to-fork define our kitchens.</p>
+				<a href="/resort/dining" class="resort-link resort-link-arrow experience-link">Discover More</a>
+			</div>
+		</div>
+		<div class="resort-experience-block experience-block resort-experience-left">
+			<div class="resort-experience-img experience-image"><img src="https://images.pexels.com/photos/2098428/pexels-photo-2098428.jpeg?w=800&auto=compress" alt="Adventure & Discovery" loading="lazy" /></div>
+			<div class="resort-experience-content experience-text">
+				<span class="resort-label experience-category">Experiences</span>
+				<h2 class="experience-heading">Adventure & Discovery</h2>
+				<p class="experience-desc">Trek through rainforest trails, bird-watch at dawn, or take a guided tour of our coffee estate. Curated experiences for every pace.</p>
+				<a href="/resort/experiences" class="resort-link resort-link-arrow experience-link">Discover More</a>
+			</div>
+		</div>
+	</section>
+	<section class="resort-testimonials resort-section resort-section-green testimonials-section">
+		<div class="resort-testimonials-inner">
+			<h2 class="resort-section-title resort-section-title-light">What Our Guests Say</h2>
+			<div class="resort-testimonial-carousel" id="resort-testimonial-carousel">
+				<div class="resort-testimonial active">
+					<blockquote class="testimonial-quote">Vanadhara is not just a stay—it is a recalibration. We left feeling restored.</blockquote>
+					<cite class="testimonial-author">— Priya M., Mumbai, India</cite>
+					<span class="resort-testimonial-stars testimonial-stars">★★★★★</span>
+				</div>
+				<div class="resort-testimonial">
+					<blockquote class="testimonial-quote">The spa and the views are unmatched. Already planning our return.</blockquote>
+					<cite class="testimonial-author">— James & Sarah L., London, UK</cite>
+					<span class="resort-testimonial-stars testimonial-stars">★★★★★</span>
+				</div>
+				<div class="resort-testimonial">
+					<blockquote class="testimonial-quote">Coorg’s beauty, met with such understated luxury. Perfect honeymoon.</blockquote>
+					<cite class="testimonial-author">— Arjun & Meera, Bangalore, India</cite>
+					<span class="resort-testimonial-stars testimonial-stars">★★★★★</span>
+				</div>
+			</div>
+			<div class="resort-testimonial-dots" id="resort-testimonial-dots"></div>
+		</div>
+	</section>
+	<section class="resort-instagram resort-section">
+		<h2 class="resort-section-title">Follow Our Story — @vanadharacoorg</h2>
+		<div class="resort-instagram-strip">
+			<a href="https://instagram.com/vanadharacoorg" target="_blank" rel="noopener" class="resort-instagram-item"><img src="https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg?w=400&auto=compress" alt="" loading="lazy" /></a>
+			<a href="https://instagram.com/vanadharacoorg" target="_blank" rel="noopener" class="resort-instagram-item"><img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?w=400&auto=compress" alt="" loading="lazy" /></a>
+			<a href="https://instagram.com/vanadharacoorg" target="_blank" rel="noopener" class="resort-instagram-item"><img src="https://images.pexels.com/photos/3997993/pexels-photo-3997993.jpeg?w=400&auto=compress" alt="" loading="lazy" /></a>
+			<a href="https://instagram.com/vanadharacoorg" target="_blank" rel="noopener" class="resort-instagram-item"><img src="https://images.pexels.com/photos/2098428/pexels-photo-2098428.jpeg?w=400&auto=compress" alt="" loading="lazy" /></a>
+			<a href="https://instagram.com/vanadharacoorg" target="_blank" rel="noopener" class="resort-instagram-item"><img src="https://images.pexels.com/photos/941861/pexels-photo-941861.jpeg?w=400&auto=compress" alt="" loading="lazy" /></a>
+			<a href="https://instagram.com/vanadharacoorg" target="_blank" rel="noopener" class="resort-instagram-item"><img src="https://images.pexels.com/photos/1267360/pexels-photo-1267360.jpeg?w=400&auto=compress" alt="" loading="lazy" /></a>
+		</div>
+	</section>
+</main>
+{% include "luxury_resort/templates/includes/footer.html" %}

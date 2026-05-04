@@ -1,0 +1,94 @@
+{% include "luxury_resort/templates/includes/navbar.html" %}
+<main class="resort-main resort-booking-page">
+	<section class="resort-section resort-booking-section">
+		<div class="resort-booking-layout">
+			<div class="resort-booking-form-wrap">
+				<h1 class="resort-section-title">Reserve Your Stay</h1>
+				<form id="resort-booking-form" class="resort-booking-form">
+					<div class="resort-booking-step active" data-step="1">
+						<h2>Select Your Stay</h2>
+						<div class="resort-form-row">
+							<div class="resort-form-group"><label for="checkin">Check-in</label><input type="date" id="checkin" name="check_in" required /></div>
+							<div class="resort-form-group"><label for="checkout">Check-out</label><input type="date" id="checkout" name="check_out" required /></div>
+						</div>
+						<div class="resort-form-row">
+							<div class="resort-form-group"><label for="adults">Adults</label><select id="adults" name="adults"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4+</option></select></div>
+							<div class="resort-form-group"><label for="children">Children</label><select id="children" name="children"><option value="0" selected>0</option><option value="1">1</option><option value="2">2</option><option value="3">3+</option></select></div>
+						</div>
+						<div class="resort-form-group">
+							<label>Room Type</label>
+							<div class="resort-room-select-cards">
+								<label class="resort-room-select-card"><input type="radio" name="room_type" value="Garden Pool Villa" data-rate="28000" /><span>Garden Pool Villa</span><small>From ₹ 28,000 / night</small></label>
+								<label class="resort-room-select-card"><input type="radio" name="room_type" value="Clifftop Suite" data-rate="38000" /><span>Clifftop Suite</span><small>From ₹ 38,000 / night</small></label>
+								<label class="resort-room-select-card"><input type="radio" name="room_type" value="Presidential Residence" data-rate="125000" /><span>Presidential Residence</span><small>From ₹ 1,25,000 / night</small></label>
+							</div>
+						</div>
+						<div class="resort-form-group"><label for="special_requests">Special requests</label><textarea id="special_requests" name="special_requests" rows="2"></textarea></div>
+						<button type="button" class="resort-btn resort-btn-gold resort-booking-next">Continue</button>
+					</div>
+					<div class="resort-booking-step" data-step="2">
+						<h2>Guest Details</h2>
+						<div class="resort-form-group"><label for="title">Title</label><select id="title" name="title"><option>Mr</option><option>Mrs</option><option>Ms</option><option>Dr</option></select></div>
+						<div class="resort-form-row">
+							<div class="resort-form-group"><label for="first_name">First name</label><input type="text" id="first_name" name="first_name" required /></div>
+							<div class="resort-form-group"><label for="last_name">Last name</label><input type="text" id="last_name" name="last_name" required /></div>
+						</div>
+						<div class="resort-form-row">
+							<div class="resort-form-group"><label for="email">Email</label><input type="email" id="email" name="email" required /></div>
+							<div class="resort-form-group"><label for="phone">Phone</label><input type="tel" id="phone" name="phone" placeholder="+91 " /></div>
+						</div>
+						<div class="resort-form-group"><label for="country">Country</label><input type="text" id="country" name="country" /></div>
+						<div class="resort-form-group"><label for="loyalty">Loyalty number (optional)</label><input type="text" id="loyalty" name="loyalty_number" /></div>
+						<div class="resort-form-group"><label>Special occasion</label><div class="resort-checkbox-group"><label><input type="checkbox" name="special_occasion" value="Anniversary" /> Anniversary</label><label><input type="checkbox" name="special_occasion" value="Birthday" /> Birthday</label><label><input type="checkbox" name="special_occasion" value="Honeymoon" /> Honeymoon</label></div></div>
+						<div class="resort-booking-step-actions">
+							<button type="button" class="resort-btn resort-booking-back">← Back</button>
+							<button type="button" class="resort-btn resort-btn-gold resort-booking-next">Continue</button>
+						</div>
+					</div>
+					<div class="resort-booking-step" data-step="3">
+						<h2>Confirm & Pay</h2>
+						<div id="resort-booking-summary-inline" class="resort-booking-summary-inline"></div>
+						<div class="resort-form-group"><label>Payment</label><select id="payment_method" name="payment_method"><option value="card">Credit Card</option><option value="transfer">Bank Transfer</option><option value="resort">Pay at Resort</option></select></div>
+						<div id="resort-card-form" class="resort-card-form">
+							<div class="resort-card-flip-wrap" id="resort-card-flip-wrap">
+								<div class="resort-card-inner">
+									<div class="resort-card-front">
+										<input type="text" name="card_number" placeholder="Card number" maxlength="19" />
+										<input type="text" name="card_name" placeholder="Name on card" />
+										<div class="resort-form-row"><input type="text" name="card_expiry" placeholder="MM/YY" maxlength="5" /><input type="text" name="card_cvv" placeholder="CVV" maxlength="4" id="resort-card-cvv" /></div>
+									</div>
+									<div class="resort-card-back">
+										<input type="text" name="card_cvv_back" placeholder="CVV" maxlength="4" readonly tabindex="-1" />
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="resort-form-group"><label><input type="checkbox" name="terms" required /> I agree to the terms and cancellation policy</label></div>
+						<div class="resort-booking-step-actions">
+							<button type="button" class="resort-btn resort-booking-back">← Back</button>
+							<button type="submit" class="resort-btn resort-btn-gold" id="resort-confirm-btn">Confirm Reservation</button>
+						</div>
+					</div>
+				</form>
+				<div id="resort-booking-success" class="resort-booking-success" style="display:none;">
+					<div class="resort-success-check">✓</div>
+					<h2>Reservation Confirmed</h2>
+					<p>Your reference number: <strong id="resort-booking-ref"></strong></p>
+					<p>We have sent a confirmation to your email.</p>
+				</div>
+			</div>
+			<aside class="resort-booking-summary-panel" id="resort-booking-summary-panel">
+				<div class="resort-booking-summary-sticky">
+					<h3>Your Stay</h3>
+					<div id="resort-summary-image" class="resort-summary-image"><img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?w=400&auto=compress" alt="" /></div>
+					<p id="resort-summary-room" class="resort-summary-room">—</p>
+					<p id="resort-summary-dates">—</p>
+					<p id="resort-summary-nights">—</p>
+					<p id="resort-summary-rate" class="resort-summary-rate">—</p>
+					<p id="resort-summary-total" class="resort-summary-total">—</p>
+				</div>
+			</aside>
+		</div>
+	</section>
+</main>
+{% include "luxury_resort/templates/includes/footer.html" %}

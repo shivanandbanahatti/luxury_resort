@@ -1,0 +1,32 @@
+{% include "luxury_resort/templates/includes/navbar.html" %}
+<main class="resort-main">
+	<section class="resort-page-hero" style="background-image: url('https://images.pexels.com/photos/1134176/pexels-photo-1134176.jpeg?w=1920&auto=compress');">
+		<div class="resort-page-hero-overlay"></div>
+		<h1 class="resort-page-hero-title">Contact</h1>
+	</section>
+	<section class="resort-section">
+		<div class="resort-contact-grid">
+			<div class="resort-contact-info">
+				<h2>Vanadhara Resort</h2>
+				<address>
+					Vanadhara Resort, Madikeri Hills<br />
+					Coorg (Kodagu), Karnataka — 571201<br />
+					India
+				</address>
+				<p><strong>Reservations</strong><br /><a href="tel:+918272123456">+91-82721-23456</a></p>
+				<p><a href="mailto:stay@vanadhara.com">stay@vanadhara.com</a></p>
+			</div>
+			<div class="resort-contact-form-wrap">
+				<h2>Send a message</h2>
+				<form class="resort-contact-form" action="#" method="post">
+					<div class="resort-form-group"><label for="contact-name">Name</label><input type="text" id="contact-name" name="name" required /></div>
+					<div class="resort-form-group"><label for="contact-email">Email</label><input type="email" id="contact-email" name="email" required /></div>
+					<div class="resort-form-group"><label for="contact-subject">Subject</label><input type="text" id="contact-subject" name="subject" /></div>
+					<div class="resort-form-group"><label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="4" required></textarea></div>
+					<button type="submit" class="resort-btn resort-btn-gold">Send</button>
+				</form>
+			</div>
+		</div>
+	</section>
+</main>
+{% include "luxury_resort/templates/includes/footer.html" %}

@@ -1,0 +1,44 @@
+{% include "luxury_resort/templates/includes/navbar.html" %}
+<main class="resort-main">
+	<section class="resort-page-hero" style="background-image: url('https://images.pexels.com/photos/189296/pexels-photo-189296.jpeg?w=1920&auto=compress');">
+		<div class="resort-page-hero-overlay"></div>
+		<h1 class="resort-page-hero-title">Gallery</h1>
+	</section>
+	<section class="resort-section">
+		<div class="resort-filter-tabs" id="resort-gallery-tabs">
+			<button type="button" class="resort-tab active" data-category="all">All</button>
+			<button type="button" class="resort-tab" data-category="rooms">Rooms</button>
+			<button type="button" class="resort-tab" data-category="dining">Dining</button>
+			<button type="button" class="resort-tab" data-category="spa">Spa</button>
+			<button type="button" class="resort-tab" data-category="outdoors">Outdoors</button>
+			<button type="button" class="resort-tab" data-category="events">Events</button>
+		</div>
+		<div class="resort-gallery-masonry" id="resort-gallery">
+			<div class="resort-gallery-item" data-category="rooms"><img src="https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg?w=600&auto=compress" alt="Resort" loading="lazy" data-caption="Vanadhara Resort" /></div>
+			<div class="resort-gallery-item" data-category="rooms"><img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?w=600&auto=compress" alt="Villa" loading="lazy" data-caption="Garden Pool Villa" /></div>
+			<div class="resort-gallery-item" data-category="dining"><img src="https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg?w=600&auto=compress" alt="Dining" loading="lazy" data-caption="The Terrace" /></div>
+			<div class="resort-gallery-item" data-category="spa"><img src="https://images.pexels.com/photos/3997993/pexels-photo-3997993.jpeg?w=600&auto=compress" alt="Spa" loading="lazy" data-caption="Spa Collective" /></div>
+			<div class="resort-gallery-item" data-category="outdoors"><img src="https://images.pexels.com/photos/2098428/pexels-photo-2098428.jpeg?w=600&auto=compress" alt="Mountains" loading="lazy" data-caption="Coorg Hills" /></div>
+			<div class="resort-gallery-item" data-category="outdoors"><img src="https://images.pexels.com/photos/189296/pexels-photo-189296.jpeg?w=600&auto=compress" alt="Landscape" loading="lazy" data-caption="Madikeri Hills" /></div>
+			<div class="resort-gallery-item" data-category="rooms"><img src="https://images.pexels.com/photos/1838554/pexels-photo-1838554.jpeg?w=600&auto=compress" alt="Suite" loading="lazy" data-caption="Clifftop Suite" /></div>
+			<div class="resort-gallery-item" data-category="rooms"><img src="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?w=600&auto=compress" alt="Suite view" loading="lazy" data-caption="Valley View" /></div>
+			<div class="resort-gallery-item" data-category="dining"><img src="https://images.pexels.com/photos/941861/pexels-photo-941861.jpeg?w=600&auto=compress" alt="Dining" loading="lazy" data-caption="Dining Venue" /></div>
+			<div class="resort-gallery-item" data-category="rooms"><img src="https://images.pexels.com/photos/1579253/pexels-photo-1579253.jpeg?w=600&auto=compress" alt="Residence" loading="lazy" data-caption="Presidential Residence" /></div>
+			<div class="resort-gallery-item" data-category="dining"><img src="https://images.pexels.com/photos/1267360/pexels-photo-1267360.jpeg?w=600&auto=compress" alt="Bar" loading="lazy" data-caption="The Dune Bar" /></div>
+			<div class="resort-gallery-item" data-category="spa"><img src="https://images.pexels.com/photos/4056723/pexels-photo-4056723.jpeg?w=600&auto=compress" alt="Wellness" loading="lazy" data-caption="Wellness Journey" /></div>
+			<div class="resort-gallery-item" data-category="outdoors"><img src="https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?w=600&auto=compress" alt="Pool" loading="lazy" data-caption="Infinity Pool" /></div>
+			<div class="resort-gallery-item" data-category="dining"><img src="https://images.pexels.com/photos/299347/pexels-photo-299347.jpeg?w=600&auto=compress" alt="Grill" loading="lazy" data-caption="Ember & Oak" /></div>
+			<div class="resort-gallery-item" data-category="outdoors"><img src="https://images.pexels.com/photos/975771/pexels-photo-975771.jpeg?w=600&auto=compress" alt="Estate" loading="lazy" data-caption="Coffee Estate" /></div>
+			<div class="resort-gallery-item" data-category="rooms"><img src="https://images.pexels.com/photos/3659683/pexels-photo-3659683.jpeg?w=600&auto=compress" alt="Villa" loading="lazy" data-caption="Estate Villa" /></div>
+			<div class="resort-gallery-item" data-category="outdoors"><img src="https://images.pexels.com/photos/1365425/pexels-photo-1365425.jpeg?w=600&auto=compress" alt="Adventure" loading="lazy" data-caption="Adventure" /></div>
+			<div class="resort-gallery-item" data-category="rooms"><img src="https://images.pexels.com/photos/2291624/pexels-photo-2291624.jpeg?w=600&auto=compress" alt="Villa" loading="lazy" data-caption="Estate Villa" /></div>
+		</div>
+	</section>
+	<div id="resort-lightbox" class="resort-lightbox" aria-hidden="true">
+		<button type="button" class="resort-lightbox-close" aria-label="Close">×</button>
+		<button type="button" class="resort-lightbox-prev" aria-label="Previous">‹</button>
+		<button type="button" class="resort-lightbox-next" aria-label="Next">›</button>
+		<div class="resort-lightbox-content"><img src="" alt="" /><p class="resort-lightbox-caption"></p></div>
+	</div>
+</main>
+{% include "luxury_resort/templates/includes/footer.html" %}
